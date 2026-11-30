@@ -4,8 +4,8 @@
 # Author: Nikolay Dvurechensky
 # Site: https://dvurechensky.pro/
 # Gmail: dvurechenskysoft@gmail.com
-# Last Updated: 29 ноября 2026 06:50:50
-# Version: 1.0.238
+# Last Updated: 30 ноября 2026 09:15:10
+# Version: 1.0.239
 # ========================================
 import re
 import sys
