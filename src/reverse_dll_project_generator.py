@@ -4,8 +4,8 @@
 # Author: Nikolay Dvurechensky
 # Site: https://dvurechensky.pro/
 # Gmail: dvurechenskysoft@gmail.com
-# Last Updated: 31 декабря 2026 13:28:31
-# Version: 1.0.270
+# Last Updated: 02 января 2027 12:24:55
+# Version: 1.0.271
 # ========================================
 """
 reverse_dll_project_generator.py
